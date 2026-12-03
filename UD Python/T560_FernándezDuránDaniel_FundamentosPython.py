@@ -13,7 +13,7 @@ print(nombre, "\n", referencia,"\n", precio,"\n",disponible)
 
 nomCliente = None
 apellidosCliente = None
-NIFCliente = None
+nifCliente = None
 correoCliente = None
 telefonoCliente = None
 
@@ -60,7 +60,7 @@ print("Producto: ", nombre_producto, "\n",
 # Ej 7
 
 nombre_cliente = input("Introduzca el nombre: ")
-NIF_cliente = input("Introduzca el NIF: ")
+nif_cliente = input("Introduzca el NIF: ")
 correo_cliente = input("Introduzca el correo: ")
 telefono_cliente = input("Introduzca el telefono: ")
 
