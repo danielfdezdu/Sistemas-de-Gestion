@@ -67,7 +67,7 @@ telefono_cliente = input("Introduzca el telefono: ")
 if nombre_cliente is not None and NIF_cliente is not None and correo_cliente is not None and telefono_cliente is not None:
   print("El cliente se ha registrado correctamente: ",
   nombre_cliente, "\n",
-  NIF_cliente, "\n",
+  nif_cliente, "\n",
   correo_cliente, "\n",
   telefono_cliente, "\n")
 
