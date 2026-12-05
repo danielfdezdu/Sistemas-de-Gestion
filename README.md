@@ -3,7 +3,7 @@
 
 ## 📑 Descripción del Repositorio
 
-Repositorio que recopila las prácticas, módulos, ejercicios y proyectos realizados en el módulo de **Sistemas de Gestión Empresarial (SGE)** utilizando **Odoo** durante el curso académico 2026/2027.
+Repositorio que recopila las prácticas, módulos, ejercicios y proyectos realizados en el módulo de Sistemas de Gestión Empresarial utilizando Odoo durante el curso académico 2026/2027.
 
 ## 🏫 Información del Curso
 - **Ciclo Formativo:** Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)
