@@ -1,5 +1,5 @@
 
-![Logo]([https://files.catbox.moe/8pmpyn.png](https://files.catbox.moe/co6xxy.png))
+![Logo]([[https://files.catbox.moe/8pmpyn.png](https://files.catbox.moe/co6xxy.png)](https://imagepaste.org/v/qzgf3jj9.webp))
 
 
 ## 📑 Descripción del Repositorio
