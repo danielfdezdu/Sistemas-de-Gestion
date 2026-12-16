@@ -15,7 +15,7 @@ Repositorio que recopila las prácticas, módulos, ejercicios y proyectos realiz
 - **ERP:** Odoo
 - **Lenguajes:** Python, XML, JavaScript, CSS
 - **Bases de Datos:** PostgreSQL
-- **Control de Versiones:** Git / GitHub
+- **Control de Versiones:** Git
 - **Entorno de Desarrollo (IDE):** Visual Studio Code
 
 ## 👨‍💻 Autor
