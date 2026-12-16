@@ -13,7 +13,7 @@ Repositorio que recopila las prácticas, módulos, ejercicios y proyectos realiz
 ## 🛠️ Tecnologías y Herramientas
 
 - **ERP:** Odoo
-- **Lenguajes:** Python, XML
+- **Lenguajes:** Python, XML, JavaScript, CSS
 - **Bases de Datos:** PostgreSQL
 - **Control de Versiones:** Git / GitHub
 - **Entorno de Desarrollo (IDE):** Visual Studio Code
